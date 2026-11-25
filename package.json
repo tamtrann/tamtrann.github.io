@@ -1,0 +1,11 @@
+{
+  "name": "tam-tran-personal-site",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node server.mjs",
+    "start": "node server.mjs",
+    "check": "node --check server.mjs && node --check site.js && node --check js/typing.js && node --check js/reveal.js && node --check js/shortcuts.js && node --check js/status.js && node --check js/caption.js && node --check js/cursor.js && node --check js/glitch.js"
+  }
+}
