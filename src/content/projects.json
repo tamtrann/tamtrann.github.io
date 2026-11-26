@@ -1,0 +1,15 @@
+[
+  {
+    "slug": "what-the-frontend",
+    "title": "What the Frontend",
+    "kind": "Video series & gallery",
+    "year": "2026",
+    "tint": "#2747ff",
+    "featured": true,
+    "summary": "Short videos where I vibe-code web experiments, and an open gallery where you can try each one and read the React code behind it.",
+    "links": [
+      { "label": "Gallery", "href": "https://tamtrann.github.io/what-the-frontend/" },
+      { "label": "Source", "href": "https://github.com/tamtrann/what-the-frontend" }
+    ]
+  }
+]
