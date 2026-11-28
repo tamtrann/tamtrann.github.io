@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
-import { BASE_TINT, links, projects } from './content/site';
+import { BASE_TINT, links, operatingPrinciple, projects } from './content/site';
 import type { LetterScene } from './scene/LetterScene';
 
 const reducedMotion = () => window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -185,6 +185,14 @@ export function App() {
               <p>Building software thoughtfully, leading a team, working with AI, and the books and films that stay with me.</p>
             </div>
           </div>
+          <figure className="principle" aria-labelledby="principle-title">
+            <h3 id="principle-title">Operating principle</h3>
+            <blockquote>
+              {operatingPrinciple.map((line) => (
+                <p key={line}>{line}</p>
+              ))}
+            </blockquote>
+          </figure>
         </section>
 
         <section className="contact" id="contact" data-formation="contact" aria-labelledby="contact-title">
@@ -203,6 +211,11 @@ export function App() {
             <li>
               <a className="contact-link" href={links.github} target="_blank" rel="noreferrer">
                 GitHub<span className="sr-only"> (opens in a new tab)</span>
+              </a>
+            </li>
+            <li>
+              <a className="contact-link" href={links.tiktok} target="_blank" rel="noreferrer">
+                TikTok<span className="sr-only"> (opens in a new tab)</span>
               </a>
             </li>
           </ul>
