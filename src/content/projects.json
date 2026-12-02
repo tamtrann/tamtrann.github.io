@@ -24,5 +24,18 @@
       { "label": "Live demo", "href": "https://tamtrann.github.io/what-the-frontend/#/landing-pages/pho-above-the-clouds" },
       { "label": "Source", "href": "https://github.com/tamtrann/what-the-frontend/tree/main/projects/landing-pages/pho-above-the-clouds" }
     ]
+  },
+  {
+    "slug": "walls-down",
+    "title": "Walls Down",
+    "kind": "Landing page",
+    "year": "2026",
+    "tint": "#FF385C",
+    "featured": true,
+    "summary": "An independent concept for a holiday-rental listing shown like a life-sim build mode: the walls of a clay villa drop away, you orbit the house, lift off the upper floor and tap each room, then book the stay.",
+    "links": [
+      { "label": "Live demo", "href": "https://tamtrann.github.io/what-the-frontend/#/landing-pages/walls-down" },
+      { "label": "Source", "href": "https://github.com/tamtrann/what-the-frontend/tree/main/projects/landing-pages/walls-down" }
+    ]
   }
 ]
